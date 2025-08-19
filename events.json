@@ -1,0 +1,4 @@
+{"eventType":"ORDER_CREATED","orderId":"ORD001","customerId":"CUST001","totalAmount":299.99,"items":[{"itemId":"ITEM001","qty":2}]}
+{"eventType":"PAYMENT_RECEIVED","orderId":"ORD001","amountPaid":299.99}
+{"eventType":"SHIPPING_SCHEDULED","orderId":"ORD001","shippingDate":"2025-08-20"}
+{"eventType":"ORDER_CANCELLED","orderId":"ORD002","reason":"Customer requested cancellation"}
